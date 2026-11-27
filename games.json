@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-20T09:40:12.012Z",
+  "last_updated": "2026-11-27T10:30:56.282Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -350,6 +350,20 @@
       "start_date": "2026-11-19T16:00:00.000Z",
       "end_date": "2026-11-26T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/mark-of-the-deep-f7dc08"
+    },
+    {
+      "id": "0623017cf9f341efbe07557f46beb4e8",
+      "title": "Firestone – Idle Clicker Online RPG",
+      "start_date": "2026-11-26T16:00:00.000Z",
+      "end_date": "2026-12-03T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b"
+    },
+    {
+      "id": "f0a333114190492c84a9decd2bb43875",
+      "title": "Bread and Fred",
+      "start_date": "2026-11-26T16:00:00.000Z",
+      "end_date": "2026-12-03T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362"
     }
   ]
 }
