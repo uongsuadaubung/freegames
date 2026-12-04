@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T10:30:56.282Z",
+  "last_updated": "2026-12-04T02:51:00.373Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -364,6 +364,13 @@
       "start_date": "2026-11-26T16:00:00.000Z",
       "end_date": "2026-12-03T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362"
+    },
+    {
+      "id": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "title": "Strange Antiquities",
+      "start_date": "2026-12-03T16:00:00.000Z",
+      "end_date": "2026-12-10T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660"
     }
   ]
 }
