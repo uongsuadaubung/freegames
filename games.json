@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T16:21:21.564Z",
+  "last_updated": "2026-12-18T07:44:17.122Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -378,6 +378,13 @@
       "start_date": "2026-12-10T16:00:00.000Z",
       "end_date": "2026-12-17T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition"
+    },
+    {
+      "id": "b5d4165634b946f2a40e5162a7b6288f",
+      "title": "My Time at Sandrock",
+      "start_date": "2026-12-17T16:00:00.000Z",
+      "end_date": "2026-12-18T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock"
     }
   ]
 }
