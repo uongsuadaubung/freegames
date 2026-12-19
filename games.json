@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:44:17.122Z",
+  "last_updated": "2026-12-19T07:27:39.278Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -385,6 +385,13 @@
       "start_date": "2026-12-17T16:00:00.000Z",
       "end_date": "2026-12-18T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock"
+    },
+    {
+      "id": "7b086ec5e2da42aa95a0197c4bea79e2",
+      "title": "PlateUp!",
+      "start_date": "2026-12-18T16:00:00.000Z",
+      "end_date": "2026-12-19T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/plateup-a99631"
     }
   ]
 }
