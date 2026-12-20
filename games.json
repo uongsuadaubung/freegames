@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:27:39.278Z",
+  "last_updated": "2026-12-20T07:35:58.899Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -392,6 +392,13 @@
       "start_date": "2026-12-18T16:00:00.000Z",
       "end_date": "2026-12-19T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/plateup-a99631"
+    },
+    {
+      "id": "72467132b3e742c79481a79eaf6c9acc",
+      "title": "1000xRESIST",
+      "start_date": "2026-12-19T16:00:00.000Z",
+      "end_date": "2026-12-20T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/1000xresist-fd0537"
     }
   ]
 }
