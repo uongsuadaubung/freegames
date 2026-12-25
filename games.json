@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:17:54.291Z",
+  "last_updated": "2026-12-25T08:34:09.156Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -427,6 +427,13 @@
       "start_date": "2026-12-23T16:00:00.000Z",
       "end_date": "2026-12-24T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/fortune-seller-218103"
+    },
+    {
+      "id": "b515df1279a240a493e3841f3e6a0dc3",
+      "title": "Sea of Stars: Sunset Edition",
+      "start_date": "2026-12-24T16:00:00.000Z",
+      "end_date": "2026-12-25T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97"
     }
   ]
 }
