@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T08:58:42.396Z",
+  "last_updated": "2026-12-31T08:57:17.805Z",
   "games": [
     {
       "id": "73a4416d5cdb42f682d504fdf48e987b",
@@ -469,6 +469,13 @@
       "start_date": "2026-12-29T16:00:00.000Z",
       "end_date": "2026-12-30T16:00:00.000Z",
       "store_url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc"
+    },
+    {
+      "id": "59e442a7230d4f5ea04d51c79d4eda1e",
+      "title": "Another Crab's Treasure",
+      "start_date": "2026-12-30T16:00:00.000Z",
+      "end_date": "2026-12-31T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46"
     }
   ]
 }
